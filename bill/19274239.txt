@@ -1,0 +1,25 @@
+
+		XYZ-Inventory
+	 Phone No. 98725****** , Delhi-125001
+===============================================
+ Customer Name: Karl
+ Ph no.: 092837465738
+ Bill No. 19274239			Date: 19/05/2025
+===============================================
+ Product Name			QTY	Price
+===============================================
+        
+ Sanicare Cotton Rolls 10g			1	P. 6.00
+ Argentina Meat Loaf 170g			5	P. 160.00
+ Argentina Beef Loaf 150g			5	P. 150.00
+ Australian Karne Norte 100g			5	P. 115.00
+ Lucky Me! Pancit Canton ChiliMansi 60g			10	P. 140.00
+ Lucky Me! Pancit Canton Extra Hot Chili 60g			10	P. 140.00
+ Lucky Me! Spicy Labuyo Beef Noodle 50g			10	P. 130.00
+===============================================
+ Bill Amount				P.841.0
+ Discount				P.42.05
+ Net Pay				P.798.95
+===============================================
+
+        

@@ -1,0 +1,22 @@
+
+		XYZ-Inventory
+	 Phone No. 98725****** , Delhi-125001
+===============================================
+ Customer Name: Kyla Cubelo
+ Ph no.: 09485734832
+ Bill No. 22223725			Date: 22/05/2025
+===============================================
+ Product Name			QTY	Price
+===============================================
+        
+ Lucky Me! Pancit Canton ChiliMansi 60g			10	P. 140.00
+ Mariko Sardines w/ Chili 155g			12	P. 288.00
+ Colgate Charcoal 20g			13	P. 156.00
+ Johnson's Baby Oil Aloe vera 30ml			1	P. 35.00
+===============================================
+ Bill Amount				P.619.0
+ Discount				P.30.95
+ Net Pay				P.588.05
+===============================================
+
+        

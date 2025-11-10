@@ -1,0 +1,22 @@
+
+		XYZ-Inventory
+	 Phone No. 98725****** , Delhi-125001
+===============================================
+ Customer Name: Karl
+ Ph no.: 09283746274372
+ Bill No. 19274273			Date: 19/05/2025
+===============================================
+ Product Name			QTY	Price
+===============================================
+        
+ Colgate Charcoal 20g			15	P. 180.00
+ Mariko Sardines w/ Chili 155g			14	P. 336.00
+ Lucky Me! Pancit Canton ChiliMansi 60g			15	P. 210.00
+ Lucky Me! Spicy Labuyo Beef Noodle 50g			13	P. 169.00
+===============================================
+ Bill Amount				P.895.0
+ Discount				P.44.75
+ Net Pay				P.850.25
+===============================================
+
+        

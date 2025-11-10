@@ -1,0 +1,21 @@
+
+		XYZ-Inventory
+	 Phone No. 98725****** , Delhi-125001
+===============================================
+ Customer Name: Yanni
+ Ph no.: 09384726542
+ Bill No. 21213681			Date: 21/05/2025
+===============================================
+ Product Name			QTY	Price
+===============================================
+        
+ Mega Sardines w/ Chili 155g			10	P. 250.00
+ Argentina Beef Loaf 150g			10	P. 300.00
+ Johnson's Baby Oil Aloe vera 30ml			12	P. 420.00
+===============================================
+ Bill Amount				P.970.0
+ Discount				P.48.5
+ Net Pay				P.921.5
+===============================================
+
+        
